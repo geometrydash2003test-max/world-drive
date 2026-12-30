@@ -1,0 +1,9 @@
+{
+  "name": "World Drive OSM",
+  "short_name": "WorldDrive",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0c1220",
+  "theme_color": "#0c1220"
+}
